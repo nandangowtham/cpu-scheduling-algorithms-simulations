@@ -1,0 +1,573 @@
+{
+  "processes": [
+    {
+      "processID": 1,
+      "arrivalTime": 0,
+      "burstTime": 5,
+      "priority": 2,
+      "state": "NEW"
+    },
+    {
+      "processID": 2,
+      "arrivalTime": 1,
+      "burstTime": 3,
+      "priority": 1,
+      "state": "NEW"
+    },
+    {
+      "processID": 3,
+      "arrivalTime": 2,
+      "burstTime": 8,
+      "priority": 4,
+      "state": "NEW"
+    },
+    {
+      "processID": 4,
+      "arrivalTime": 3,
+      "burstTime": 6,
+      "priority": 3,
+      "state": "NEW"
+    }
+  ],
+  "lastSchedule": {
+    "ok": true,
+    "algorithm": "FCFS",
+    "timeQuantum": null,
+    "gantt": [
+      {
+        "processID": 1,
+        "startTime": 0,
+        "endTime": 5,
+        "isIdle": false
+      },
+      {
+        "processID": 2,
+        "startTime": 5,
+        "endTime": 8,
+        "isIdle": false
+      },
+      {
+        "processID": 3,
+        "startTime": 8,
+        "endTime": 16,
+        "isIdle": false
+      },
+      {
+        "processID": 4,
+        "startTime": 16,
+        "endTime": 22,
+        "isIdle": false
+      }
+    ],
+    "metrics": [
+      {
+        "processID": 1,
+        "arrivalTime": 0,
+        "burstTime": 5,
+        "priority": 2,
+        "firstStartTime": 0,
+        "completionTime": 5,
+        "turnaroundTime": 5,
+        "waitingTime": 0,
+        "responseTime": 0,
+        "state": "TERMINATED"
+      },
+      {
+        "processID": 2,
+        "arrivalTime": 1,
+        "burstTime": 3,
+        "priority": 1,
+        "firstStartTime": 5,
+        "completionTime": 8,
+        "turnaroundTime": 7,
+        "waitingTime": 4,
+        "responseTime": 4,
+        "state": "TERMINATED"
+      },
+      {
+        "processID": 3,
+        "arrivalTime": 2,
+        "burstTime": 8,
+        "priority": 4,
+        "firstStartTime": 8,
+        "completionTime": 16,
+        "turnaroundTime": 14,
+        "waitingTime": 6,
+        "responseTime": 6,
+        "state": "TERMINATED"
+      },
+      {
+        "processID": 4,
+        "arrivalTime": 3,
+        "burstTime": 6,
+        "priority": 3,
+        "firstStartTime": 16,
+        "completionTime": 22,
+        "turnaroundTime": 19,
+        "waitingTime": 13,
+        "responseTime": 13,
+        "state": "TERMINATED"
+      }
+    ],
+    "averages": {
+      "avgWaitingTime": 5.75,
+      "avgTurnaroundTime": 11.25,
+      "avgResponseTime": 5.75,
+      "totalDuration": 22,
+      "cpuUtilization": 100,
+      "contextSwitches": 3
+    }
+  },
+  "lastComparison": {
+    "ok": true,
+    "timeQuantum": 3,
+    "results": [
+      {
+        "algorithm": "FCFS",
+        "timeQuantum": null,
+        "gantt": [
+          {
+            "processID": 1,
+            "startTime": 0,
+            "endTime": 5,
+            "isIdle": false
+          },
+          {
+            "processID": 2,
+            "startTime": 5,
+            "endTime": 8,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 8,
+            "endTime": 16,
+            "isIdle": false
+          },
+          {
+            "processID": 4,
+            "startTime": 16,
+            "endTime": 22,
+            "isIdle": false
+          }
+        ],
+        "metrics": [
+          {
+            "processID": 1,
+            "arrivalTime": 0,
+            "burstTime": 5,
+            "priority": 2,
+            "firstStartTime": 0,
+            "completionTime": 5,
+            "turnaroundTime": 5,
+            "waitingTime": 0,
+            "responseTime": 0,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 2,
+            "arrivalTime": 1,
+            "burstTime": 3,
+            "priority": 1,
+            "firstStartTime": 5,
+            "completionTime": 8,
+            "turnaroundTime": 7,
+            "waitingTime": 4,
+            "responseTime": 4,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 3,
+            "arrivalTime": 2,
+            "burstTime": 8,
+            "priority": 4,
+            "firstStartTime": 8,
+            "completionTime": 16,
+            "turnaroundTime": 14,
+            "waitingTime": 6,
+            "responseTime": 6,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 4,
+            "arrivalTime": 3,
+            "burstTime": 6,
+            "priority": 3,
+            "firstStartTime": 16,
+            "completionTime": 22,
+            "turnaroundTime": 19,
+            "waitingTime": 13,
+            "responseTime": 13,
+            "state": "TERMINATED"
+          }
+        ],
+        "averages": {
+          "avgWaitingTime": 5.75,
+          "avgTurnaroundTime": 11.25,
+          "avgResponseTime": 5.75,
+          "totalDuration": 22,
+          "cpuUtilization": 100,
+          "contextSwitches": 3
+        }
+      },
+      {
+        "algorithm": "SJF",
+        "timeQuantum": null,
+        "gantt": [
+          {
+            "processID": 1,
+            "startTime": 0,
+            "endTime": 5,
+            "isIdle": false
+          },
+          {
+            "processID": 2,
+            "startTime": 5,
+            "endTime": 8,
+            "isIdle": false
+          },
+          {
+            "processID": 4,
+            "startTime": 8,
+            "endTime": 14,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 14,
+            "endTime": 22,
+            "isIdle": false
+          }
+        ],
+        "metrics": [
+          {
+            "processID": 1,
+            "arrivalTime": 0,
+            "burstTime": 5,
+            "priority": 2,
+            "firstStartTime": 0,
+            "completionTime": 5,
+            "turnaroundTime": 5,
+            "waitingTime": 0,
+            "responseTime": 0,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 2,
+            "arrivalTime": 1,
+            "burstTime": 3,
+            "priority": 1,
+            "firstStartTime": 5,
+            "completionTime": 8,
+            "turnaroundTime": 7,
+            "waitingTime": 4,
+            "responseTime": 4,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 3,
+            "arrivalTime": 2,
+            "burstTime": 8,
+            "priority": 4,
+            "firstStartTime": 14,
+            "completionTime": 22,
+            "turnaroundTime": 20,
+            "waitingTime": 12,
+            "responseTime": 12,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 4,
+            "arrivalTime": 3,
+            "burstTime": 6,
+            "priority": 3,
+            "firstStartTime": 8,
+            "completionTime": 14,
+            "turnaroundTime": 11,
+            "waitingTime": 5,
+            "responseTime": 5,
+            "state": "TERMINATED"
+          }
+        ],
+        "averages": {
+          "avgWaitingTime": 5.25,
+          "avgTurnaroundTime": 10.75,
+          "avgResponseTime": 5.25,
+          "totalDuration": 22,
+          "cpuUtilization": 100,
+          "contextSwitches": 3
+        }
+      },
+      {
+        "algorithm": "PRIORITY",
+        "timeQuantum": null,
+        "gantt": [
+          {
+            "processID": 1,
+            "startTime": 0,
+            "endTime": 5,
+            "isIdle": false
+          },
+          {
+            "processID": 2,
+            "startTime": 5,
+            "endTime": 8,
+            "isIdle": false
+          },
+          {
+            "processID": 4,
+            "startTime": 8,
+            "endTime": 14,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 14,
+            "endTime": 22,
+            "isIdle": false
+          }
+        ],
+        "metrics": [
+          {
+            "processID": 1,
+            "arrivalTime": 0,
+            "burstTime": 5,
+            "priority": 2,
+            "firstStartTime": 0,
+            "completionTime": 5,
+            "turnaroundTime": 5,
+            "waitingTime": 0,
+            "responseTime": 0,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 2,
+            "arrivalTime": 1,
+            "burstTime": 3,
+            "priority": 1,
+            "firstStartTime": 5,
+            "completionTime": 8,
+            "turnaroundTime": 7,
+            "waitingTime": 4,
+            "responseTime": 4,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 3,
+            "arrivalTime": 2,
+            "burstTime": 8,
+            "priority": 4,
+            "firstStartTime": 14,
+            "completionTime": 22,
+            "turnaroundTime": 20,
+            "waitingTime": 12,
+            "responseTime": 12,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 4,
+            "arrivalTime": 3,
+            "burstTime": 6,
+            "priority": 3,
+            "firstStartTime": 8,
+            "completionTime": 14,
+            "turnaroundTime": 11,
+            "waitingTime": 5,
+            "responseTime": 5,
+            "state": "TERMINATED"
+          }
+        ],
+        "averages": {
+          "avgWaitingTime": 5.25,
+          "avgTurnaroundTime": 10.75,
+          "avgResponseTime": 5.25,
+          "totalDuration": 22,
+          "cpuUtilization": 100,
+          "contextSwitches": 3
+        }
+      },
+      {
+        "algorithm": "RR",
+        "timeQuantum": 3,
+        "gantt": [
+          {
+            "processID": 1,
+            "startTime": 0,
+            "endTime": 3,
+            "isIdle": false
+          },
+          {
+            "processID": 2,
+            "startTime": 3,
+            "endTime": 6,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 6,
+            "endTime": 9,
+            "isIdle": false
+          },
+          {
+            "processID": 4,
+            "startTime": 9,
+            "endTime": 12,
+            "isIdle": false
+          },
+          {
+            "processID": 1,
+            "startTime": 12,
+            "endTime": 14,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 14,
+            "endTime": 17,
+            "isIdle": false
+          },
+          {
+            "processID": 4,
+            "startTime": 17,
+            "endTime": 20,
+            "isIdle": false
+          },
+          {
+            "processID": 3,
+            "startTime": 20,
+            "endTime": 22,
+            "isIdle": false
+          }
+        ],
+        "metrics": [
+          {
+            "processID": 1,
+            "arrivalTime": 0,
+            "burstTime": 5,
+            "priority": 2,
+            "firstStartTime": 0,
+            "completionTime": 14,
+            "turnaroundTime": 14,
+            "waitingTime": 9,
+            "responseTime": 0,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 2,
+            "arrivalTime": 1,
+            "burstTime": 3,
+            "priority": 1,
+            "firstStartTime": 3,
+            "completionTime": 6,
+            "turnaroundTime": 5,
+            "waitingTime": 2,
+            "responseTime": 2,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 3,
+            "arrivalTime": 2,
+            "burstTime": 8,
+            "priority": 4,
+            "firstStartTime": 6,
+            "completionTime": 22,
+            "turnaroundTime": 20,
+            "waitingTime": 12,
+            "responseTime": 4,
+            "state": "TERMINATED"
+          },
+          {
+            "processID": 4,
+            "arrivalTime": 3,
+            "burstTime": 6,
+            "priority": 3,
+            "firstStartTime": 9,
+            "completionTime": 20,
+            "turnaroundTime": 17,
+            "waitingTime": 11,
+            "responseTime": 6,
+            "state": "TERMINATED"
+          }
+        ],
+        "averages": {
+          "avgWaitingTime": 8.5,
+          "avgTurnaroundTime": 14,
+          "avgResponseTime": 3,
+          "totalDuration": 22,
+          "cpuUtilization": 100,
+          "contextSwitches": 7
+        }
+      }
+    ]
+  },
+  "resources": {
+    "processCount": 5,
+    "resourceCount": 3,
+    "processIDs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "allocation": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "maximum": [
+      [
+        7,
+        5,
+        3
+      ],
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        9,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        3
+      ]
+    ],
+    "available": [
+      3,
+      3,
+      2
+    ]
+  }
+}
